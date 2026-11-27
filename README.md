@@ -28,4 +28,3 @@ Les pages légales sont à faire relire par un juriste avant l'immatriculation (
 
 ## À compléter avant la mise en ligne
 
-- Adresse e-mail dans la section Contact
