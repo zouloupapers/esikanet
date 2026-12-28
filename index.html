@@ -14,8 +14,23 @@ var P=["accueil","kitoko-web","entreprises","marketing","chine","applications","
 document.documentElement.setAttribute("data-page",P.indexOf(h)>-1?h:"accueil");document.documentElement.classList.add("js-spa");
 if("IntersectionObserver" in window&&!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)){document.documentElement.classList.add("js-anim")}})();
 </script>
-<title>Esika Net</title>
-<meta name="description" content="Esika Net, agence digitale au Congo-Brazzaville : sites web et boutiques en ligne avec Kitoko Web, applications mobiles et web sur mesure.">
+<title>Esika Net · Sites web, boutiques en ligne et applications au Congo-Brazzaville</title>
+<meta name="description" content="Esika Net, agence digitale à Brazzaville et Pointe-Noire : sites web dès 25 000 FCFA, boutiques en ligne, Pack Entreprise, marketing, Esika Chine et applications sur mesure. Paiement MTN MoMo ou Airtel Money.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Esika Net">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://esikanet.forum/">
+<meta property="og:title" content="Esika Net · Sites web, boutiques en ligne et applications au Congo-Brazzaville">
+<meta property="og:description" content="Esika Net, agence digitale à Brazzaville et Pointe-Noire : sites web dès 25 000 FCFA, boutiques en ligne, Pack Entreprise, marketing, Esika Chine et applications sur mesure. Paiement MTN MoMo ou Airtel Money.">
+<meta property="og:image" content="https://esikanet.forum/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Esika Net : sites web, boutiques en ligne et applications au Congo-Brazzaville">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Esika Net · Sites web, boutiques en ligne et applications au Congo-Brazzaville">
+<meta name="twitter:description" content="Esika Net, agence digitale à Brazzaville et Pointe-Noire : sites web dès 25 000 FCFA, boutiques en ligne, Pack Entreprise, marketing, Esika Chine et applications sur mesure. Paiement MTN MoMo ou Airtel Money.">
+<meta name="twitter:image" content="https://esikanet.forum/og-image.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Esika Net", "url": "https://esikanet.forum/", "logo": "https://esikanet.forum/favicon.png", "image": "https://esikanet.forum/og-image.jpg", "description": "Agence digitale au Congo-Brazzaville : sites web, boutiques en ligne, marketing et applications.", "telephone": "+242056068018", "email": "esikanet@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Brazzaville", "addressCountry": "CG"}, "areaServed": [{"@type": "City", "name": "Brazzaville"}, {"@type": "City", "name": "Pointe-Noire"}], "priceRange": "25 000 FCFA – 250 000 FCFA", "currenciesAccepted": "XAF", "paymentAccepted": "MTN Mobile Money, Airtel Money"}</script>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -186,9 +201,9 @@ a{color:inherit}
 .app h3{font-size:30px;letter-spacing:-.03em}
 .app-tag{font-weight:600;color:var(--band-accent)}
 .app-body > p:not(.app-tag){color:var(--band-muted)}
-.app ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:8px}
-.app li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:10px;font-size:15px;color:var(--band-text)}
-.app li::before{content:"→";font-family:var(--font-mono);color:var(--band-accent)}
+.app-body ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:8px}
+.app-body li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:10px;font-size:15px;color:var(--band-text)}
+.app-body li::before{content:"→";font-family:var(--font-mono);color:var(--band-accent)}
 
 .phone{width:min(236px,100%);aspect-ratio:9/18;margin-inline:auto;padding:8px;border-radius:34px;background:var(--phone-frame);box-shadow:0 0 0 1px var(--band-line),0 30px 50px -24px var(--phone-shadow)}
 .screen{height:100%;border-radius:27px;overflow:hidden;display:flex;flex-direction:column}
@@ -1387,7 +1402,7 @@ input[aria-invalid="true"]{border-color:var(--z-corail)}
   var pages = {};
   views.forEach(function(v){ pages[v.getAttribute("data-view")] = true; });
   var titles = {
-    "accueil": "Esika Net",
+    "accueil": "Esika Net · Sites web, boutiques en ligne et applications au Congo-Brazzaville",
     "kitoko-web": "Kitoko Web · Esika Net",
     "entreprises": "Pack Entreprise · Esika Net",
     "marketing": "Marketing · Esika Net",
@@ -1418,7 +1433,7 @@ input[aria-invalid="true"]{border-color:var(--z-corail)}
       if (v.getAttribute("data-view") === name) { void v.offsetWidth; v.classList.add("view-in"); }
     });
     toTop();
-    document.title = titles[name] || "Esika Net";
+    document.title = titles[name] || "Esika Net · Sites web, boutiques en ligne et applications au Congo-Brazzaville";
     setActive(name === "accueil" ? null : name);
     document.querySelectorAll(".endnav-grid a").forEach(function(a){
       if (a.getAttribute("data-nav") === name) a.setAttribute("aria-current", "page");
